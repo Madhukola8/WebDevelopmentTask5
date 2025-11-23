@@ -8,7 +8,7 @@ class WeatherAPI {
     constructor() {
         // OpenWeatherMap API Configuration
         // IMPORTANT: Replace with your own API key from https://openweathermap.org/api
-        this.apiKey = 'd51cbc2e34461222c27a1f0f30608eba'; // Add your API key here
+        this.apiKey = ''; // Add your API key here
         this.baseUrl = 'https://api.openweathermap.org/data/2.5';
         this.geoUrl = 'https://api.openweathermap.org/geo/1.0';
         
